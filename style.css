@@ -1,0 +1,84 @@
+.linear__list {
+  width: 1000px;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.linear__item1 {
+  width: 200px;
+  height: 200px;
+  background-image: linear-gradient(135deg, #ff007f, #ffb347);
+}
+
+.linear__item2 {
+  width: 200px;
+  height: 200px;
+  background-image: linear-gradient(135deg, #ff6a00, #ee0979);
+}
+
+.linear__item3 {
+  width: 200px;
+  height: 200px;
+  background-image: linear-gradient(to right top, red, #ffd200);
+}
+
+.linear__item4 {
+  width: 200px;
+  height: 200px;
+  background-image: linear-gradient(to right top, #1ad552, yellow);
+}
+
+.linear__item5 {
+  width: 200px;
+  height: 200px;
+  background-image: linear-gradient(to right, #00c6ff, #1ad552);
+}
+
+.linear__item6 {
+  width: 200px;
+  height: 200px;
+  background-image: linear-gradient(to top right, #1ad552, #ffd200, #b91d73);
+}
+
+.linear__item7 {
+  width: 200px;
+  height: 200px;
+  background-image: linear-gradient(to bottom right, #ffd200, #f953c6);
+}
+
+.linear__item8 {
+  width: 200px;
+  height: 200px;
+  background-image: linear-gradient(
+    to bottom right,
+    #36d1dc,
+    blueviolet,
+    #ee0979
+  );
+}
+
+.two {
+  width: 800px;
+  height: 100px;
+  background-image: linear-gradient(to right, #076400 50%, #db153e 50%);
+}
+
+.five {
+  width: 800px;
+  height: 100px;
+  background-image: linear-gradient(
+    to right,
+    #5fb9b0 0%,
+    #5fb9b0 20%,
+    #f6e2b3 20%,
+    #f6e2b3 40%,
+    #f58a75 40%,
+    #f58a75 60%,
+    #f25c4c 60%,
+    #f25c4c 80%,
+    #c52d24 80%,
+    #c52d24 100%
+  );
+}
